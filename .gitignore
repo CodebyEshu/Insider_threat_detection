@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+venv/
+.vscode/
+
+# Exclude large raw data files
+data/raw/
+data/answers/
+data/processed/train_*.csv
+
+# Exclude large encoder files
+artifacts/encoders_*.pkl
+
+# Keep essential files
+!artifacts/model_*.pkl
+!artifacts/*.json
+!data/processed/testing.csv
